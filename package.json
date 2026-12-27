@@ -27,13 +27,13 @@
     "style:fix:unsafe": "ultracite fix --unsafe"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.3.0",
+    "@tailwindcss/vite": "^4.3.5",
     "gh-pages": "^6.3.0",
-    "lefthook": "^2.1.9",
-    "oxfmt": "^0.52.0",
+    "lefthook": "^2.3.3",
+    "oxfmt": "^0.84.0",
     "oxlint": "^1.67.0",
     "tailwindcss": "^4.3.0",
     "ultracite": "^8.4.1",
-    "vite": "^8.0.16"
+    "vite": "^8.4.5"
   }
 }
